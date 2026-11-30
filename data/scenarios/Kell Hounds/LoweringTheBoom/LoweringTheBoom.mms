@@ -26,7 +26,6 @@ description: |
   *Goal: Playing as the Marik force, escape the Kell Hounds.*
 
 map:
-  boardrows: 2
   boards:
     - file: Map Set 2/16x17 BattleTech.board
     - file: Map Set 2/16x17 Lake Area.board
@@ -89,7 +88,7 @@ factions:
     hyperaggression: 9
     herdmentality: 3
     bravery: 8
-    forcedwithdrawal: false
+    forcedwithdraw: false
 
   victory:
     - modify: onlyatend

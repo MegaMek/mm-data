@@ -27,7 +27,6 @@ description: |
   *Goal: Playing as Zakahashi's Zombies, break through the Kell Hounds forces.*
 
 map:
-  boardrows: 2
   boards:
     - file: Map Set 5/16x17 Open Terrain 1.board
       modify: rotate

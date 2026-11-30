@@ -26,7 +26,6 @@ description: |
   *Goal: Playing as the Kell Hounds force, catch the Marik forces before they can flee.*
 
 map:
-  boardrows: 2
   boards:
     - file: Map Set 2/16x17 BattleTech.board
     - file: Map Set 2/16x17 Lake Area.board
