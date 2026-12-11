@@ -45,7 +45,6 @@ planet:
     temperature: 322
     water: 0
     smallMoons: 0
-planet:
   - name: Yemoja
     type: DWARF_TERRESTRIAL
     orbitalDist: 0.48
@@ -61,13 +60,11 @@ planet:
     temperature: 105
     water: 0
     smallMoons: 0
-# new invented planet to adjust for Scarborough's canonical system position, please edit as needed to make it make sense
-planet:
-    - name: Samho
+  - name: Samho
     type: DWARF_TERRESTRIAL
     orbitalDist: 0.63
-    sysPos: 2
-    icon: rock9
+    sysPos: 3
+    icon: rock1
     pressure: VACUUM
     atmosphere: NONE
     gravity: 0.13
@@ -78,7 +75,6 @@ planet:
     temperature: -65
     water: 0
     smallMoons: 1
-planet:
   - name:
       source: canon
       value: Scarborough
@@ -319,8 +315,7 @@ planet:
           source: SUCS
           version: 2026.09.01
           value: []
-planet:
-    - name: Age
+  - name: Age
     type: GAS_GIANT
     orbitalDist: 3.12
     sysPos: 5
