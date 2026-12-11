@@ -442,7 +442,15 @@ planet:
             - CSR
       - date: '3069-06-28'
         faction:
-          source: canon
+          source: 'Jihad: Final Reckoning'
+          version: 2026.12.11
+          value:
+            - DC
+# DC nukes Galedon V for two weeks mid-February 3070, effectively ending the planet for all MekHQ purposes despite it showing up as dead/dying in Jihad Secrets: The Blake Documents. Nobody is going to come for contracts here post-3070.
+      - date: '3070-02-20'
+        faction:
+          source: 'Jihad: Final Reckoning'
+          version: 2026.12.11
           value:
             - ABN
         hpg:
@@ -450,14 +458,13 @@ planet:
           value: X
         population: 0.0
         socioIndustrial: X-X-X-X-X
-      - date: '3075-12-31'
         administration:
           source: SUCS
-          version: 2026.09.01
+          version: 2026.12.11
           value: []
         capitalType:
           source: SUCS
-          version: 2026.09.01
+          version: 2026.12.11
           value: ''
   - name: Galedon VI
     type: ICE_GIANT

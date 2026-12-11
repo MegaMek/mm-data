@@ -19,40 +19,129 @@ id: Scarborough
 sucsId: 2256
 xcood: -15.527
 ycood: -272.015
-spectralType: K7V
-primarySlot: 1
+spectralType:
+    source: 'Empire Alone, p. 112'
+    value: M0V
+primarySlot:
+    source: 'Empire Alone, p. 112'
+    value: 4
+# According to Empire Alone, p. 112, Scarborough does have a zenith recharge station. This event is copied from Andurien's YML.
+event:
+  - date: '2355-10-22'
+    zenithCharge: yes
+planet:
+  - name: Dagda
+    type: DWARF_TERRESTRIAL
+    orbitalDist: 0.24
+    sysPos: 1
+    icon: rock4
+    pressure: VACUUM
+    atmosphere: NONE
+    gravity: 0.09
+    diameter: 1500
+    density: 4.0
+    dayLength: 18
+    yearLength: 0.7
+    temperature: 322
+    water: 0
+    smallMoons: 0
+planet:
+  - name: Yemoja
+    type: DWARF_TERRESTRIAL
+    orbitalDist: 0.48
+    sysPos: 2
+    icon: rock10
+    pressure: VACUUM
+    atmosphere: NONE
+    gravity: 0.11
+    diameter: 2800
+    density: 5.5
+    dayLength: 21
+    yearLength: 1.2
+    temperature: 105
+    water: 0
+    smallMoons: 0
+# new invented planet to adjust for Scarborough's canonical system position, please edit as needed to make it make sense
+planet:
+    - name: Samho
+    type: DWARF_TERRESTRIAL
+    orbitalDist: 0.63
+    sysPos: 2
+    icon: rock9
+    pressure: VACUUM
+    atmosphere: NONE
+    gravity: 0.13
+    diameter: 3400
+    density: 5.4
+    dayLength: 54
+    yearLength: 2.3
+    temperature: -65
+    water: 0
+    smallMoons: 1
 planet:
   - name:
       source: canon
       value: Scarborough
     type: TERRESTRIAL
-    orbitalDist: 0.24
-    sysPos: 1
+    orbitalDist: 0.96
+    sysPos:
+        source: 'Empire Alone, p. 112'
+        value: 4
     icon: green22
-    pressure: STANDARD
-    atmosphere: TAINTED_POISON
+    pressure:
+        source: 'Empire Alone, p. 112'
+        value: STANDARD
+    atmosphere:
+        source: 'Empire Alone, p. 112'
+        value: BREATHABLE
     composition: Nitrogen and Oxygen, plus trace gases
-    gravity: 1.17
+    gravity:
+        source: 'Empire Alone, p. 112'
+        value: 0.8
     diameter: 12000
     density: 6.8337
     dayLength: 24
     yearLength: 0.8
-    temperature: 34
-    water: 42
-    lifeForm: AMPHIBIAN
+    temperature:
+        source: 'Empire Alone'
+        value: 27
+    water:
+        source: 'Empire Alone, p. 112'
+        value: 85
+    lifeForm:
+        source: 'Empire Alone, p. 112'
+        value: PLANT
     landmass:
-      - name: Sheffield
-        capital: Sheffield City
-    satellite:
-      - name: Grimes Alpha
-        size: medium
-        icon: oddmoon1
-      - name: Grimes Beta
-        size: medium
-        icon: oddmoon2
-      - name: Grimes Gamma
-        size: medium
-        icon: oddmoon3
+      - name:
+          source: 'Empire Alone, p. 112'
+          value: Falsgrave
+      - name:
+          source: 'Empire Alone, p. 112'
+          value: Ayton
+      - name:
+          source: 'Empire Alone, p. 112'
+          value: Throxenby
+      - name:
+          source: 'Empire Alone, p. 112'
+          value: Everly
+      - name:
+          source: 'Empire Alone, p. 112'
+          value: Crossgates
+      - name:
+          source: 'Empire Alone, p. 112'
+          value: Eastfield
+      - name:
+          source: 'Empire Alone, p. 112'
+          value: Osgodby
+      - name:
+          source: 'Empire Alone, p. 112'
+          value: Suffield
+      - name:
+          source: 'Empire Alone, p. 112'
+          value: Silpho
+        capital:
+            source: 'Empire Alone, p. 112'
+            value: Pancho
     event:
       - date: '2271-12-31'
         faction:
@@ -230,40 +319,11 @@ planet:
           source: SUCS
           version: 2026.09.01
           value: []
-  - name: Dagda
-    type: DWARF_TERRESTRIAL
-    orbitalDist: 0.96
-    sysPos: 2
-    icon: rock4
-    pressure: VACUUM
-    atmosphere: NONE
-    gravity: 0.09
-    diameter: 1500
-    density: 4.0
-    dayLength: 18
-    yearLength: 1.2
-    temperature: -87
-    water: 0
-    smallMoons: 1
-  - name: Yemoja
-    type: DWARF_TERRESTRIAL
-    orbitalDist: 1.68
-    sysPos: 3
-    icon: rock10
-    pressure: VACUUM
-    atmosphere: NONE
-    gravity: 0.13
-    diameter: 1800
-    density: 5.0
-    dayLength: 21
-    yearLength: 2.3
-    temperature: -133
-    water: 0
-    smallMoons: 1
-  - name: Age
+planet:
+    - name: Age
     type: GAS_GIANT
     orbitalDist: 3.12
-    sysPos: 4
+    sysPos: 5
     icon: gasg12
     pressure: VERY_HIGH
     atmosphere: TOXIC_POISON
@@ -296,44 +356,3 @@ planet:
       - name: Han Zhongli
         size: medium
         icon: oddmoon1
-  - name: Qamata's Wheel
-    type: GAS_GIANT
-    orbitalDist: 6.0
-    sysPos: 5
-    icon: gasg38
-    pressure: VERY_HIGH
-    atmosphere: TOXIC_POISON
-    composition: Hydrogen and Helium, plus trace gases
-    gravity: 2.39
-    diameter: 140000
-    density: 1.2
-    dayLength: 16
-    yearLength: 14.7
-    smallMoons: 20
-  - name: Xango
-    type: ICE_GIANT
-    orbitalDist: 11.76
-    sysPos: 6
-    icon: iceg8
-    pressure: VERY_HIGH
-    atmosphere: TOXIC_POISON
-    composition: Hydrogen and Helium, plus trace gases
-    gravity: 0.8
-    diameter: 40000
-    density: 1.4
-    dayLength: 19
-    yearLength: 40.3
-    smallMoons: 9
-    satellite:
-      - name: Saceruela I
-        size: giant
-        icon: rock1
-      - name: Saceruela II
-        size: large
-        icon: rock14
-      - name: Saceruela III
-        size: large
-        icon: rock12
-      - name: Saceruela IV
-        size: large
-        icon: rock13
