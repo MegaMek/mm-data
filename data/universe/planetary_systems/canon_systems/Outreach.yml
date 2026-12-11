@@ -83,7 +83,7 @@ planet:
 
       If the Dragoons are in control of the planet, Remus is the site of their private industries and training facilities that are away from their public face in Harlech and the Hiring Hall on the continent of Romulus.
 
-      Outreach is the primary hiring location for the mercenary trade from the 3030s after Wolf’s Dragoons opened the Hiring Hall until its destruction at the hands of disenfranchised mercenaries and later Word of Blake in 3067.
+      Outreach is the primary hiring location for the mercenary trade from the mid-3030s after Wolf’s Dragoons opened the Hiring Hall until its destruction at the hands of disenfranchised mercenaries and later Word of Blake in 3067.
 
       ---
 
@@ -340,33 +340,31 @@ planet:
           value:
             - Tikonov Commonality
             - Region 4
-      - date: '3030-12-05'
-        faction:
-          source: canon
-          value:
-            - MERC
-        population: 1696188118.0
-        socioIndustrial: B-B-C-B-B
-        hiringHall:
-          source: 'Field Manual: Mercenaries, Revised'
-          value: GREAT
-      - date: '3030-12-31'
+      - date: '3030-03-03'
         faction:
           source: SUCS
-          version: 2026.09.01
+          version: 2026.12.11
           value:
             - TFR
         administration:
           source: SUCS
           version: 2026.09.01
           value: []
-      - date: '3040-01-01'
-        population: 1712378689.0
-      - date: '3040-12-31'
+# feel like this faction setup is a better compromise to show that Wolf's Dragoons have a stake on the planet, while FC still has overall political authority overall at this point in BT time
+      - date: '3030-08-16'
         faction:
-          source: SUCS
-          version: 2026.09.01
+          source: 'Null Set, Lethal Heritage (prologue)'
+          version: 2026.12.11
           value:
+            - IND
+            - TFR
+# TFR merges with FC
+      - date: '3031-09-07'
+        faction:
+          source: 'Historical: War of 3039'
+          version: 2026.12.11
+          value:
+            - IND
             - FC
         administration:
           source: SUCS
@@ -375,6 +373,28 @@ planet:
             - Sarna March
             - Terra Firma Operational Area
             - Region 2
+        population: 1696188118.0
+        socioIndustrial: B-B-C-B-B
+# canonically the hiring hall ramps up and expands over a period of a few years, this change is meant to reflect that progression
+      - date: '3032-03-01'
+        hiringHall:
+          version: 2026.12.11
+          source: 'Mercenary's Handbook 3055'
+          value: STANDARD
+# Hiring hall now at its full capability
+      - date: '3037-08-06'
+        hiringHall:
+          version: 2026.12.11
+          source: 'Field Manual: Mercenaries, Revised; Mercenary's Handbook 3055'
+          value: GREAT
+      - date: '3040-01-01'
+         population: 1712378689.0
+#     - date: '3040-12-31'
+#        faction:
+#         source: SUCS
+#         version: 2026.09.01
+#         value:
+#            - FC
       - date: '3045-01-01'
         socioIndustrial:
           source: canon
