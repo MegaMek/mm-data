@@ -30,11 +30,18 @@ event:
     zenithCharge: yes
   - date: '2603-01-31'
     nadirCharge: yes
-# commenting these out, per Empire Alone p. 105, Gibraltar still has zenith & nadir recharge stations by 3152. Not sure anyone built new ones
-#  - date: '2806-08-19'
-#    nadirCharge: no
-#  - date: '2808-04-14'
-#    zenithCharge: no
+  - date: '2806-08-19'
+    nadirCharge: no
+  - date: '2808-04-14'
+    zenithCharge: no
+  - date: '3152-01-01'
+    nadirCharge:
+        source: 'Empire Alone, p. 105'
+        value: yes
+  - date: '3152-01-01'
+    zenithCharge:
+        source: 'Empire Alone, p. 105'
+        value: yes
 planet:
   - name:
       source: canon
@@ -150,8 +157,7 @@ planet:
         population: 164763114.0
       - date: '2657-01-20'
         hpg:
-            source: 'Empire Alone, p. 105'
-            value: A
+            value: B
       - date: '2660-01-01'
         population: 175975216.0
       - date: '2670-01-01'
@@ -318,6 +324,10 @@ planet:
           source: SUCS
           version: 2026.09.01
           value: []
+      - date: '3152-01-01'
+        hpg:
+            source: 'Empire Alone, p. 105'
+            value: A
       - date: '3152-12-31'
         faction:
           source: SUCS
