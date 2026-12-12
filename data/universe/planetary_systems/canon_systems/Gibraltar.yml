@@ -19,8 +19,12 @@ id: Gibraltar
 sucsId: 952
 xcood: -359.596
 ycood: -139.898
-spectralType: K7V
-primarySlot: 1
+spectralType:
+    source: 'Empire Alone, p. 105'
+    value: M0V
+primarySlot:
+    source: 'Empire Alone, p. 105'
+    value: 1
 event:
   - date: '2599-01-01'
     zenithCharge: yes
@@ -30,31 +34,72 @@ event:
     nadirCharge: no
   - date: '2808-04-14'
     zenithCharge: no
+  - date: '3152-01-01'
+    nadirCharge:
+        source: 'Empire Alone, p. 105'
+        value: yes
+  - date: '3152-01-01'
+    zenithCharge:
+        source: 'Empire Alone, p. 105'
+        value: yes
 planet:
   - name:
       source: canon
       value: Gibraltar
     type: TERRESTRIAL
     orbitalDist: 0.24
-    sysPos: 1
+    sysPos:
+        source: 'Empire Alone, p. 105'
+        value: 1
     icon: green52
-    pressure: THIN
-    atmosphere: BREATHABLE
+    pressure:
+        source: 'Empire Alone, p. 105'
+        value: THIN
+    atmosphere:
+        source: 'Empire Alone, p. 105'
+        value: BREATHABLE
     composition: Nitrogen and Oxygen, plus trace gases
-    gravity: 1.11
+    gravity:
+        source: 'Empire Alone, p. 105'
+        value: 1.1
     diameter: 11400
     density: 6.8337
     dayLength: 23
     yearLength: 0.8
-    temperature: 29
-    water: 35
-    lifeForm: REPTILE
-    smallMoons: 2
+    temperature:
+        source: 'Empire Alone, p. 105'
+        value: 25
+    water:
+        source: 'Empire Alone, p. 105'
+        value: 81
+    lifeForm:
+        source: 'Empire Alone, p. 105'
+        value: REPTILE
+    smallMoons:
+        source: 'Empire Alone, p. 105'
+        value: 0
     landmass:
-      - name: New Puerto Libertador A
-        capital: Facatativá
-      - name: New Puerto Libertador B
-      - name: New Puerto Libertador C
+      - name:
+            source: 'Empire Alone, p. 105'
+            value: Argleton
+      - name:
+            source: 'Empire Alone, p. 105'
+            value: Scarfolk
+      - name:
+            source: 'Empire Alone, p. 105'
+            value: Middlemarch
+      - name:
+            source: 'Empire Alone, p. 105'
+            value: Sodor
+      - name:
+            source: 'Empire Alone, p. 105'
+            value: Royston
+      - name:
+            source: 'Empire Alone, p. 105'
+            value: Walmington
+      - name:
+            source: 'Empire Alone, p. 105'
+            value: Weatherfield
     event:
       - date: '2271-12-31'
         faction:
@@ -111,7 +156,8 @@ planet:
       - date: '2650-01-01'
         population: 164763114.0
       - date: '2657-01-20'
-        hpg: B
+        hpg:
+            value: B
       - date: '2660-01-01'
         population: 175975216.0
       - date: '2670-01-01'
@@ -150,7 +196,9 @@ planet:
       - date: '2770-01-01'
         population: 214607386.0
       - date: '2780-10-04'
-        hpg: B
+        hpg:
+            source: 'Empire Alone, p. 105'
+            value: A
         population: 213576902.0
       - date: '2790-01-01'
         population: 212625792.0
@@ -276,6 +324,10 @@ planet:
           source: SUCS
           version: 2026.09.01
           value: []
+      - date: '3152-01-01'
+        hpg:
+            source: 'Empire Alone, p. 105'
+            value: A
       - date: '3152-12-31'
         faction:
           source: SUCS
