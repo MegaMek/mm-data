@@ -15,13 +15,18 @@
 # <https://www.xbox.com/en-US/developers/rules> and it is not endorsed by or
 # affiliated with Microsoft.
 
+# ComStar declared the war over in 3025, but low-level border raiding continued
+# until the Fourth Succession War began, so the war runs up to that date.
+# Intensity was lower than the first two Succession Wars but the House borders
+# were in near-continuous conflict.
 
 wars:
-  - name: Fourth Succession War
-    start: 3026-01-01
-    end: 3030-12-31
+  - name: Third Succession War
+    start: 2866-01-01
+    end: 3028-08-19
     parties:
-      - factions: [FS, CC]
-      - factions: [FS, DC]
-      - factions: [LA, CC]
-      - factions: [LA, DC]
+      - factions: [CC, FS]
+      - factions: [CC, FWL]
+      - factions: [DC, FS]
+      - factions: [DC, LA]
+      - factions: [FWL, LA]
