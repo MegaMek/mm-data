@@ -20,6 +20,7 @@ generator:MegaMek Suite 0.51.01 on 2026-07-12
 chassis:Uni
 model:ATAE-70 ArtilleryMech
 mul id:8101
+mul2_id:PY157AAD7H
 
 Config:Quad
 techbase:Inner Sphere
@@ -29,6 +30,8 @@ published:XTR:Caveat
 rules level:5
 role:Missile Boat
 
+quirk:illegal_design
+quirk:easy_maintain
 
 mass:70
 engine:210 Fuel Cell Engine
@@ -52,9 +55,8 @@ RTL armor:9
 RTR armor:9
 RTC armor:10
 
-Weapons:2
+Weapons:1
 Thumper, Center Torso
-Thumper, Right Torso
 
 Front Left Leg:
 Hip
@@ -85,13 +87,13 @@ Foot Actuator
 -Empty-
 
 Left Torso:
-ISThumper
-ISThumper
-ISThumper
-ISThumper
-ISThumper
-ISThumper
-ISThumper
+ISThumper#1
+ISThumper#1
+ISThumper#1
+ISThumper#1
+ISThumper#1
+ISThumper#1
+ISThumper#1
 Cargo:SIZE:1.0
 Cargo:SIZE:1.0
 Cargo:SIZE:1.0
@@ -99,13 +101,13 @@ Cargo:SIZE:1.0
 -Empty-
 
 Right Torso:
-ISThumper
-ISThumper
-ISThumper
-ISThumper
-ISThumper
-ISThumper
-ISThumper
+ISThumper#1
+ISThumper#1
+ISThumper#1
+ISThumper#1
+ISThumper#1
+ISThumper#1
+ISThumper#1
 ISThumperAmmo
 Cargo:SIZE:1.0
 Cargo:SIZE:1.0
@@ -123,7 +125,7 @@ Gyro
 Fusion Engine
 Fusion Engine
 Fusion Engine
-ISThumper
+ISThumper#1
 -Empty-
 
 Head:
