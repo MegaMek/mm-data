@@ -28,7 +28,8 @@ tasks.withType(Checkstyle::class.java).configureEach {
     maxWarnings = 0  // Fail on any warning
     maxErrors = 0    // Fail on any error
     source(project.sourceSets.main.get().allSource.matching {
-        exclude("**/*.psd", "**/*.PSD")
+        // Thousands of small pictures that checkstyle.xml ignores anyway; reading them as text runs out of memory
+        exclude("**/*.psd", "**/*.PSD", "**/images/portraitParts/**/*.png")
     })
     configFile = file("${rootDir}/config/checkstyle/checkstyle.xml")
 }
