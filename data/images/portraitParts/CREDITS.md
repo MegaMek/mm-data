@@ -17,6 +17,10 @@ To view a copy of this license, visit https://creativecommons.org/licenses/by-nc
 
 Part names are saved in campaigns and unit files. Never rename or remove a part that has shipped.
 
+## Changes to all backgrounds
+
+The MegaMek Team made every background softer and darker, so that the person stands out.
+
 ## Backgrounds named after a job
 
 Files such as `mekwarrior-01.png` were recovered from the backgrounds of MegaMek's own portraits, which were made
