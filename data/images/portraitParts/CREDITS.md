@@ -13,7 +13,7 @@ To view a copy of this license, visit https://creativecommons.org/licenses/by-nc
 | `eyemap` | The same for the eyes themselves, so that an implant can cover them. |
 | `young` | Made by The MegaMek Team from the heads: how each face differs from itself at 16. Red is sideways, green is up and down. |
 | `glasses`, `hat` | Modelled and rendered by The MegaMek Team, from its own shapes. |
-| `uniform` | Cut out of MegaMek's own portraits by The MegaMek Team. CC BY-NC-SA 4.0. |
+| `uniform` | Made by Saxarba, who sent them to The MegaMek Team for this project. CC BY-NC-SA 4.0. |
 | `background` | See below. |
 
 Part names are saved in campaigns and unit files. Never rename or remove a part that has shipped.
